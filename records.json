@@ -591,6 +591,11 @@
       "total_solved": 98,
       "count_today": 0,
       "problems_today": []
+    },
+    "2027-01-02": {
+      "total_solved": 98,
+      "count_today": 0,
+      "problems_today": []
     }
   },
   "NIKITH14": {
@@ -1185,6 +1190,11 @@
       "problems_today": []
     },
     "2027-01-01": {
+      "total_solved": 0,
+      "count_today": 0,
+      "problems_today": []
+    },
+    "2027-01-02": {
       "total_solved": 0,
       "count_today": 0,
       "problems_today": []
@@ -1790,6 +1800,11 @@
       "problems_today": []
     },
     "2027-01-01": {
+      "total_solved": 53,
+      "count_today": 0,
+      "problems_today": []
+    },
+    "2027-01-02": {
       "total_solved": 53,
       "count_today": 0,
       "problems_today": []
